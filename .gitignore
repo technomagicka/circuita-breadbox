@@ -1,0 +1,50 @@
+# Build directories
+build/
+cmake-build-*/
+.cache/
+
+# IDE specific files
+.vscode/
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+.DS_Store
+
+# Compiled binaries
+*.vst3
+*.vst
+*.component
+*.app
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Object files
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# JUCE specific
+JuceLibraryCode/
+Builds/
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# AI tooling
+.claude/
+.cursor/
+.aider*
+.anthropic/
